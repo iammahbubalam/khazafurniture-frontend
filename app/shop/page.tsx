@@ -9,7 +9,7 @@ import { ShopToolbar } from "@/components/shop/ShopToolbar";
 import Link from "next/link";
 
 export const metadata = {
-  title: "Shop All | Rokomferi",
+  title: "Shop All | Khazafurniture",
   description: "Explore our complete collection of heritage craftsmanship.",
 };
 

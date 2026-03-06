@@ -180,7 +180,7 @@ export const PHILOSOPHY_CONTENT: PhilosophyContent = {
   },
   paragraphs: [
     "Eid is more than a holiday; it is a return to what matters.",
-    "Rokomferi weaves that thread back together.",
+    "Khazafurniture weaves that thread back together.",
   ],
   ctaText: "Explore the Eid Edit",
   image: "",
@@ -214,14 +214,14 @@ export interface SiteConfig {
 }
 
 export const SITE_CONFIG: SiteConfig = {
-  name: "Rokomferi",
+  name: "Khazafurniture",
   description:
     "Defining quiet luxury through texture, form, and timeless restraint.",
   logo: "/logo/logo-color.svg",
   logoWhite: "/logo/logo-white.svg",
-  copyright: "© 2026 Rokomferi. All rights reserved.",
+  copyright: "© 2026 Khazafurniture. All rights reserved.",
   contact: {
-    email: "support@rokomferi.com",
+    email: "support@khazafurniture.com",
     phone: "+1 (555) 000-0000",
     address: "123 Fashion Ave, New York, NY 10001",
   },
