@@ -67,14 +67,14 @@ export function Footer({ siteConfig, footerSections }: FooterProps) {
             {/* Branding Block: Single line for Logo+Name, Aligned Description below */}
             <div className="flex flex-col items-start gap-1.5">
               <div className="flex items-center gap-3">
-                <div className="relative h-10 w-10 flex-shrink-0">
+                {/* <div className="relative h-10 w-10 flex-shrink-0">
                   <Image
                     src={siteConfig.logo}
                     alt={siteConfig.name}
                     fill
                     className="object-contain object-left"
                   />
-                </div>
+                </div> */}
                 <span className="font-serif text-xl tracking-[0.2em] uppercase font-semibold text-primary">
                   {siteConfig.name}
                 </span>
@@ -134,10 +134,10 @@ export function Footer({ siteConfig, footerSections }: FooterProps) {
         {/* Footer Branding */}
         <div className="w-full flex justify-center border-t border-accent-subtle pt-12 pb-6 overflow-hidden relative">
           <BrandLogo
-            className="w-[90vw] md:w-[85vw] lg:w-[80vw] h-auto text-primary"
+            className="w-[90vw] md:w-[80vw] max-w-[1200px] h-auto text-primary"
             animated={true}
             variant="draw"
-            duration={2.5}
+            duration={2.0}
             repeatOnScroll={true}
             repeatInterval={7000}
           />

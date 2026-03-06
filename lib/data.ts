@@ -180,7 +180,7 @@ export const PHILOSOPHY_CONTENT: PhilosophyContent = {
   },
   paragraphs: [
     "Eid is more than a holiday; it is a return to what matters.",
-    "Khazafurniture weaves that thread back together.",
+    "Khaza Furniture weaves that thread back together.",
   ],
   ctaText: "Explore the Eid Edit",
   image: "",
@@ -214,21 +214,21 @@ export interface SiteConfig {
 }
 
 export const SITE_CONFIG: SiteConfig = {
-  name: "Khazafurniture",
+  name: "Khaza Furniture",
   description:
     "Defining quiet luxury through texture, form, and timeless restraint.",
   logo: "/logo/logo-color.svg",
   logoWhite: "/logo/logo-white.svg",
-  copyright: "© 2026 Khazafurniture. All rights reserved.",
+  copyright: "© 2026 Khaza Furniture. All rights reserved.",
   contact: {
     email: "support@khazafurniture.com",
-    phone: "+1 (555) 000-0000",
-    address: "123 Fashion Ave, New York, NY 10001",
+    phone: "+880 1XXX-XXXXXX",
+    address: "House 123, Road 45, Gulshan, Dhaka, Bangladesh",
   },
   socials: [
+    { platform: "Facebook", url: "#" },
     { platform: "Instagram", url: "#" },
-    { platform: "Pinterest", url: "#" },
-    { platform: "Twitter", url: "#" },
+    { platform: "TikTok", url: "#" },
   ],
 };
 
@@ -245,8 +245,10 @@ export const FOOTER_SECTIONS: FooterSection[] = [
   {
     title: "Shop",
     links: [
-      { label: "Ready to Wear", href: "/category/ready-to-wear" },
-      { label: "Accessories", href: "/category/women-accessories" },
+      { label: "Living Room", href: "/category/living-room" },
+      { label: "Bedroom", href: "/category/bedroom" },
+      { label: "Dining", href: "/category/dining" },
+      { label: "Office", href: "/category/office" },
     ],
   },
   {
