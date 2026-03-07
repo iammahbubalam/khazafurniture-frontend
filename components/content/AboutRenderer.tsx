@@ -20,7 +20,7 @@ export function AboutRenderer({ data }: { data: AboutPage | null }) {
     <div className="bg-white" ref={ref}>
       {/* Hero Section - Parallax & Cinematic */}
       <div className="relative h-[70vh] min-h-[500px] flex items-center justify-center overflow-hidden">
-        <motion.div style={{ y }} className="absolute inset-0 z-0">
+        <motion.div style={{ y }} className="absolute inset-0 z-0 relative">
           {data.hero.imageUrl ? (
             <Image
               src={data.hero.imageUrl}

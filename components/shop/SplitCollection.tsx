@@ -37,7 +37,7 @@ export function SplitCollection({
     >
       {/* LEFT: Fixed Campaign Visual (50% w, 100vh h) */}
       <div className="lg:w-1/2 h-[60vh] lg:h-screen lg:sticky lg:top-0 relative overflow-hidden bg-primary order-1">
-        <div className="absolute inset-0 w-full h-full">
+        <div className="absolute inset-0 w-full h-full relative">
           <Image
             src={image}
             alt={title}

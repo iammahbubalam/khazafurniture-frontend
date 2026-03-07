@@ -21,7 +21,7 @@ export function CategoryHero({ category, productCount }: CategoryHeroProps) {
           initial={{ scale: 1.1 }}
           animate={{ scale: 1 }}
           transition={{ duration: 1.5, ease: [0.25, 0.1, 0.25, 1] }}
-          className="absolute inset-0"
+          className="absolute inset-0 relative"
         >
           <Image
             src={category.image!}

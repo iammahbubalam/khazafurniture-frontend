@@ -35,6 +35,7 @@ export function UserMenu() {
               src={user.avatar}
               alt={user.firstName || "User"}
               fill
+              sizes="28px"
               className="object-cover"
               referrerPolicy="no-referrer"
             />

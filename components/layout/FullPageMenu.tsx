@@ -69,7 +69,7 @@ export function FullPageMenu({
                     animate={{ opacity: 1, y: 0 }}
                     exit={{ opacity: 0, y: "-100%" }}
                     transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
-                    className="fixed inset-0 z-[40] bg-canvas/40 backdrop-blur-3xl saturate-150 flex flex-col pt-[58px]" // Deeper ultra-transparent glassmorphism
+                    className="fixed inset-0 z-[40] bg-canvas/40 backdrop-blur-3xl saturate-150 flex flex-col pt-[50px]" // Deeper ultra-transparent glassmorphism
                 >
                     {/* Top Bar removed since Navbar covers this area */}
 
@@ -154,11 +154,6 @@ export function FullPageMenu({
 
                             {/* Section 3: World of Khazafurniture (Combined with Shop) */}
                             <div className="flex flex-col gap-6">
-                                <div className="border-b border-black/[0.15] pb-1 w-fit">
-                                    <h4 className="text-[10px] uppercase tracking-[0.2em] font-medium text-black/70">
-                                        KHAZAFURNITURE
-                                    </h4>
-                                </div>
                                 <div className="flex flex-col gap-4">
                                     {[
                                         { name: "Our Story", path: "/about" },
@@ -197,6 +192,7 @@ export function FullPageMenu({
                                             src={hoveredImage}
                                             alt="Featured"
                                             fill
+                                            sizes="(max-width: 1024px) 100vw, 600px"
                                             className="object-cover object-center"
                                             priority
                                         />
@@ -211,13 +207,13 @@ export function FullPageMenu({
                     </div>
 
                     {/* Footer of the Menu */}
-                    <div className="flex items-center justify-between px-8 md:px-16 lg:px-24 py-4 border-t border-black/[0.03] mt-auto">
-                        <div className="flex items-center gap-8">
-                            <a href="#" className="font-sans text-[7px] md:text-[8px] uppercase tracking-[0.3em] font-medium text-black/40 hover:text-black/80 transition-colors">INSTAGRAM</a>
-                            <a href="#" className="font-sans text-[7px] md:text-[8px] uppercase tracking-[0.3em] font-medium text-black/40 hover:text-black/80 transition-colors">TIKTOK</a>
-                            <a href="#" className="font-sans text-[7px] md:text-[8px] uppercase tracking-[0.3em] font-medium text-black/40 hover:text-black/80 transition-colors">PINTEREST</a>
+                    <div className="flex flex-col md:flex-row items-center justify-between px-8 md:px-16 lg:px-24 py-8 border-t border-black/[0.05] mt-auto gap-6 md:gap-0 bg-canvas/20">
+                        <div className="flex items-center gap-6 md:gap-10">
+                            <a href="#" className="font-sans text-[9px] md:text-[10px] uppercase tracking-[0.2em] font-medium text-black/50 hover:text-black transition-colors">Instagram</a>
+                            <a href="#" className="font-sans text-[9px] md:text-[10px] uppercase tracking-[0.2em] font-medium text-black/50 hover:text-black transition-colors">TikTok</a>
+                            <a href="#" className="font-sans text-[9px] md:text-[10px] uppercase tracking-[0.2em] font-medium text-black/50 hover:text-black transition-colors">Pinterest</a>
                         </div>
-                        <div className="font-sans text-[7px] md:text-[8px] uppercase tracking-[0.3em] font-medium text-black/40">
+                        <div className="font-sans text-[9px] md:text-[10px] uppercase tracking-[0.2em] font-medium text-black/30">
                             KHAZAFURNITURE © 2026
                         </div>
                     </div>

@@ -21,7 +21,11 @@ interface FeaturedCollectionsProps {
 export function FeaturedCollections({ collections }: FeaturedCollectionsProps) {
   if (!collections || collections.length === 0) return null;
 
-  return <FeaturedCollectionsContent collections={collections} />;
+  return (
+    <div className="relative">
+      <FeaturedCollectionsContent collections={collections} />
+    </div>
+  );
 }
 
 function FeaturedCollectionsContent({ collections }: FeaturedCollectionsProps) {
@@ -119,6 +123,7 @@ function CollectionCard({
             src={collection.image || "/placeholder.jpg"}
             alt={collection.title}
             fill
+            sizes="(max-width: 768px) 90vw, (max-width: 1200px) 50vw, 600px"
             className="object-cover transition-transform duration-[1.5s] ease-out group-hover:scale-110"
           />
 

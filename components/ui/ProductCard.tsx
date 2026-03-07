@@ -53,7 +53,7 @@ export function ProductCard({ product, index, priority = false, listName, listId
     >
       {/* Image Container - Taller Aspect Ratio [3/4] for Fashion */}
       <div className="relative aspect-[3/4] w-full overflow-hidden bg-canvas">
-        <Link href={`/product/${product.slug}`} className="block h-full w-full" onClick={handleSelect}>
+        <Link href={`/product/${product.slug}`} className="relative block h-full w-full" onClick={handleSelect}>
           <Image
             src={product.images?.[0] || "/placeholder.jpg"}
             alt={product.name}
@@ -78,7 +78,7 @@ export function ProductCard({ product, index, priority = false, listName, listId
                 alt={product.name}
                 fill
                 sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
-                className="object-cover"
+                className="object-cover group-hover:scale-105 transition-transform duration-700 ease-out"
               />
             </motion.div>
           )}

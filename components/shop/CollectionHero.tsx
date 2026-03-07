@@ -9,15 +9,15 @@ interface CollectionHeroProps {
   image?: string;
 }
 
-export function CollectionHero({ 
-  title, 
+export function CollectionHero({
+  title,
   description = "Curated pieces for the modern wardrobe.",
   image = "/assets/hero-bg-3.jpg" // Default fallback
 }: CollectionHeroProps) {
   return (
     <div className="relative w-full h-[40vh] md:h-[50vh] overflow-hidden flex items-center justify-center">
       {/* Background Image with Parallax-like feel (static for now) */}
-      <div className="absolute inset-0">
+      <div className="absolute inset-0 relative">
         <Image
           src={image}
           alt={title}
@@ -29,7 +29,7 @@ export function CollectionHero({
       </div>
 
       <div className="relative z-10 text-center px-4 max-w-2xl">
-        <motion.span 
+        <motion.span
           initial={{ opacity: 0, y: 10 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8 }}
@@ -37,7 +37,7 @@ export function CollectionHero({
         >
           Collection
         </motion.span>
-        
+
         <motion.h1
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}

@@ -75,7 +75,7 @@ export function Navbar({ categories, collections, siteConfig }: NavbarProps) {
           {/* 1. Menu Button - Left Aligned */}
           <div className="flex-1 flex items-center">
             <button
-              className="text-[10px] uppercase tracking-[0.15em] font-medium text-primary hover:text-black/60 transition-colors cursor-pointer"
+              className="text-[10px] uppercase tracking-[0.1em] font-medium text-primary hover:text-black/60 transition-colors cursor-pointer"
               onClick={() => setIsMenuOpen(!isMenuOpen)} // Toggle state
               aria-label={isMenuOpen ? "Close Menu" : "Open Menu"}
             >
@@ -83,10 +83,10 @@ export function Navbar({ categories, collections, siteConfig }: NavbarProps) {
             </button>
           </div>
 
-          {/* 2. Logo Section - Absolutely Centered */}
-          <div className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 z-50">
+          {/* 2. Logo Section - Flex item on mobile, Absolute on Desktop */}
+          <div className="flex-none lg:absolute lg:left-1/2 lg:top-1/2 lg:-translate-x-1/2 lg:-translate-y-1/2 z-50">
             <Link href="/" className="cursor-pointer block">
-              <div className="relative h-8 w-40 md:h-10 md:w-48 lg:w-56 transition-all duration-300">
+              <div className="relative h-7 w-24 sm:w-32 md:h-10 md:w-36 lg:w-48 xl:w-56 transition-all duration-300">
                 <Image
                   src={isMenuOpen ? siteConfig.logoWhite : siteConfig.logo}
                   alt={siteConfig.name}
@@ -98,7 +98,7 @@ export function Navbar({ categories, collections, siteConfig }: NavbarProps) {
             </Link>
           </div>
 
-          {/* 3. Empty Center Space (to maintain 3 column flex layout) */}
+          {/* 3. Empty Center Space (to maintain 3 column flex layout on desktop) */}
           <div className="hidden lg:block flex-1 pl-12">
             {/* NavMenu removed. Using FullPageMenu instead. */}
           </div>
@@ -168,8 +168,8 @@ export function Navbar({ categories, collections, siteConfig }: NavbarProps) {
               </div>
             </div>
 
-            {/* Mobile Actions: Wishlist + Shop */}
-            <div className="lg:hidden flex items-center gap-4">
+            {/* Mobile Actions: Wishlist + Shop + User */}
+            <div className="lg:hidden flex items-center gap-1.5">
               <Link
                 href="/wishlist"
                 className="text-primary/70 hover:text-primary transition-all relative p-1"
@@ -183,9 +183,11 @@ export function Navbar({ categories, collections, siteConfig }: NavbarProps) {
                 )}
               </Link>
 
+              <UserMenu />
+
               <Link
                 href="/shop"
-                className="px-4 py-1.5 border border-accent-subtle rounded-full text-[10px] uppercase tracking-widest font-bold text-primary active:bg-primary active:text-white transition-all duration-300"
+                className="px-2.5 py-1.5 border border-accent-subtle rounded-full text-[10px] uppercase tracking-widest font-bold text-primary active:bg-primary active:text-white transition-all duration-300"
               >
                 Shop
               </Link>
